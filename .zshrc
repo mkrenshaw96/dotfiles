@@ -82,7 +82,10 @@ alias wm="workmux"
 
 
 # --- Allera --- #
-alias sso="aws sso logout && aws sso login --sso-session allera"
+alias sso="aws sts get-caller-identity --profile allera-dev >/dev/null 2>&1 || aws sso login --sso-session allera"
+
+# Default to allera-dev, but keep a profile that swp already set
+export AWS_PROFILE="${AWS_PROFILE:-allera-dev}"
 # --- Allera --- #
 
 # ~~~~~~~~~~~~~~~ Aliases ~~~~~~~~~~~~~~~~~~~~~~~~
