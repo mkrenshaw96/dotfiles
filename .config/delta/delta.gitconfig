@@ -29,10 +29,45 @@
 	# Should match the name of the bat theme
 	syntax-theme = Catppuccin Mocha
 
+[delta "gruvchad"]
+	blame-palette = "#000000 #1a1d1e #242728 #2d3031 #393c3d"
+	commit-decoration-style = "#484b4c" bold box ul
+	dark = true
+	file-decoration-style = "#484b4c"
+	file-style = "#fbf1c7"
+	hunk-header-decoration-style = "#484b4c" box ul
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#787c7e"
+	hunk-header-style = file line-number syntax
+	line-numbers-left-style = "#484b4c"
+	line-numbers-minus-style = bold "#ec6b64"
+	line-numbers-plus-style = bold "#89b482"
+	line-numbers-right-style = "#484b4c"
+	line-numbers-zero-style = "#484b4c"
+	# 25% red 75% base
+	minus-emph-style = bold syntax "#523432"
+	# 10% red 90% base (DiffDelete in nvim)
+	minus-style = syntax "#322828"
+	# 25% green 75% base
+	plus-emph-style = bold syntax "#39463a"
+	# 10% green 90% base (DiffAdd in nvim)
+	plus-style = syntax "#282f2b"
+	map-styles = \
+		bold purple => syntax "#4b3a40", \
+		bold blue => syntax "#323c45", \
+		bold cyan => syntax "#374543", \
+		bold yellow => syntax "#4c4637"
+	# Should match the name of the bat theme
+	syntax-theme = Gruvchad
+
 [delta]
-	features = catppuccin-mocha
-  navigate = true
-  line-numbers = true
-  side-by-side = true
-  hyperlinks = true
+	features = gruvchad
+  navigate = true          # Use 'n' and 'N' to jump between files/diffs
+  line-numbers = true      # Show left/right line numbers
+  side-by-side = true      # Split view like VS Code
+  hyperlinks = true        # Clickable file paths and commit hashes
   tabs = 2
+
+[diff]
+  context = 15
+  interHunkContext = 10  # Merges nearby diff blocks if they are within 10 lines

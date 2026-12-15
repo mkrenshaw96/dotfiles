@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>name</key>
+  <string>Gruvchad</string>
+  <key>settings</key>
+  <array>
+    <dict>
+      <key>settings</key>
+      <dict>
+        <key>background</key>
+        <string>#000000</string>
+        <key>foreground</key>
+        <string>#c0b196</string>
+        <key>caret</key>
+        <string>#c0b196</string>
+        <key>lineHighlight</key>
+        <string>#242728</string>
+        <key>selection</key>
+        <string>#36393a</string>
+        <key>gutterForeground</key>
+        <string>#484b4c</string>
+        <key>findHighlight</key>
+        <string>#e0c080</string>
+        <key>invisibles</key>
+        <string>#404344</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Defaults</string>
+      <key>scope</key>
+      <string>source, text, variable, variable.other, meta.embedded, string.template meta.embedded, meta.template.expression, meta.mapping.value.lua variable.other.lua, variable.other.readwrite, markup</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#c0b196</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Keywords</string>
+      <key>scope</key>
+      <string>keyword, keyword.control, storage, storage.type, storage.modifier, keyword.operator.new, keyword.operator.expression, keyword.operator.ternary, keyword.operator.logical.python, keyword.operator.logical.lua, storage.type.function</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#d3869b</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Operators</string>
+      <key>scope</key>
+      <string>keyword.operator, keyword.operator.logical, storage.type.function.arrow, punctuation.separator.key-value.html, punctuation.separator.key-value.svelte, punctuation.separator.annotation.result.python, punctuation.separator.statement.and.shell, punctuation.assignment.graphql, punctuation.separator.combinator.css, punctuation.definition.custom-property.css, support.type.custom-property.css, support.type.custom-property.name.css, punctuation.separator.key-value.lua, source.lua punctuation.separator.key-value, source.graphql punctuation.separator.key-value, source.python meta.function punctuation.separator.annotation.return</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#c0b196</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Imports</string>
+      <key>scope</key>
+      <string>keyword.control.import, keyword.control.export, keyword.control.from, meta.import keyword.control.as, storage.modifier.export.shell, keyword.control.return.shell, source.shell storage.modifier, source.shell keyword.control.flow.return</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#7daea3</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Loops and exceptions</string>
+      <key>scope</key>
+      <string>keyword.control.loop, keyword.control.for.shell, keyword.control.while.shell, keyword.control.do.shell, keyword.control.done.shell</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#e0c080</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Exceptions</string>
+      <key>scope</key>
+      <string>keyword.control.trycatch</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#ec6b64</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Strings</string>
+      <key>scope</key>
+      <string>string, punctuation.definition.string, constant.other.color.rgb-value.hex.css, keyword.other.unit.px.css, constant.numeric keyword.other.unit, keyword.other.unit.percentage.css, variable.other.enummember.hcl, storage.type.string.python, markup.inserted, constant.other.symbol, constant.other.color.rgb-value, source.css constant.other.color, source.python comment.block.documentation, source.python comment.block.documentation punctuation.definition.comment</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#a9b665</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Special</string>
+      <key>scope</key>
+      <string>string.regexp, constant.character.escape, punctuation.definition.template-expression, keyword.other.interpolation, meta.fstring.python constant.character.format.placeholder.other, new.expr entity.name.function, entity.name.tag.tsx, entity.name.tag.jsx, support.type.exception.python, keyword.operator.spread.graphql, keyword.operator.nulltype.graphql, punctuation.definition.subshell.single.shell, keyword.operator.expansion.shell, string.other.link.title.markdown, source.lua meta.mapping punctuation.section.block, meta.interpolation punctuation.section.interpolation, meta.group.expansion punctuation.definition.variable, meta.group.expansion punctuation.section, meta.group.expansion keyword.operator, source.graphql storage.modifier, markup.list meta.link, meta.link.inline.description</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#86b17f</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Constants</string>
+      <key>scope</key>
+      <string>constant, constant.numeric, constant.language, support.constant, variable.language, support.type.builtin, variable.other.assignment.shell, variable.parameter.function.language.special.self.python, entity.other.attribute-name.id.css, meta.tag.metadata.doctype.html entity, markup.inline.raw, markup.inline.raw.string.markdown, markup.inline.raw.string.markdown punctuation.definition.raw.markdown, markup.fenced_code.block.markdown, markup.fenced_code.block.markdown punctuation.definition.markdown, markup.underline.link, constant.other, constant.character, source.shell variable.other.readwrite.assignment, source.python variable.other.constant, source.python variable.language, meta.tag.sgml.doctype keyword.declaration, markup.raw, markup.raw.inline, markup.raw.code-fence, markup.raw punctuation.definition.raw, markup.raw.inline punctuation.definition.raw, punctuation.definition.raw</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#e78a4e</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Properties and parameters</string>
+      <key>scope</key>
+      <string>variable.parameter, variable.other.property, variable.other.object.property, variable.other.constant.property, variable.object.property, support.variable.property, variable.other.enummember, meta.object-literal.key, support.type.property-name, punctuation.support.type.property-name, entity.name.tag.yaml, entity.other.attribute-name, variable.other.lua, entity.other.attribute.lua, variable.other.readwrite.hcl, variable.other.member.hcl, support.constant.constant.prisma, variable.graphql, meta.attribute.python, string.unquoted.argument.shell, constant.other.option, keyword.other.definition.ini, variable.other.key.toml, support.type.property-name.toml, invalid, punctuation.definition.list.begin.markdown, variable.parameter.function-call, variable.member, markup.deleted, meta.mapping.key string, meta.mapping.key string punctuation.definition.string, meta.mapping.key.lua string.unquoted, meta.mapping.key.lua entity.name.function, meta.property.lua, source.terraform variable.other.readwrite, source.terraform variable.other.member, source.terraform variable.declaration variable.other.readwrite, source.terraform meta.mapping.key string.unquoted, source.graphql meta.block entity.name, source.shell meta.function-call.arguments, source.python meta.import-name, source.python meta.member.access meta.generic-name, source.python meta.path meta.generic-name, markup.list punctuation.definition.list_item, punctuation.definition.list_item</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#ec6b64</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Functions</string>
+      <key>scope</key>
+      <string>entity.name.function, support.function, meta.function-call.generic.python, entity.name.section, entity.name.section.markdown, entity.name.section.toml, markup.heading, markup.heading punctuation.definition.heading.markdown, entity.name.function.call.shell entity.name.command.shell, variable.function, meta.function-call.generic, entity.name.command, markup.heading punctuation.definition.heading, source.python variable.function, source.python meta.qualified-name variable.function, source.python meta.function-call variable.function meta.generic-name</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#7daea3</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Types and tags</string>
+      <key>scope</key>
+      <string>entity.name.type, support.type, support.class, entity.other.inherited-class, entity.name.tag, meta.decorator entity.name.function, meta.decorator punctuation.decorator, entity.name.function.decorator.python, entity.name.function.decorator.python punctuation.definition.decorator.python, entity.name.function.directive.graphql, variable.language.relations.prisma, keyword.operator.optional_type.prisma, entity.other.attribute-name.class.css, entity.other.attribute-name.pseudo-class.css, entity.other.attribute-name.pseudo-element.css, keyword.control.at-rule, punctuation.definition.keyword.css, fenced_code.block.language, support.type.builtin.graphql, meta.shebang.shell, entity.name, support.class.component, source.css entity.name.tag, meta.decorator variable.other, storage.type.annotation, entity.name.function.decorator, entity.other.pseudo-class, entity.other.pseudo-element, source.graphql variable, source.graphql meta.block support.function, source.python variable.annotation, source.python meta.annotation meta.generic-name, source.python meta.annotation variable.annotation, source.python meta.annotation punctuation.definition.annotation, meta.code-fence.definition constant.other.language-name, source.terraform meta.type entity.name.type, comment.line.shebang, source.shell comment.line.shebang</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#e0c080</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Plain names</string>
+      <key>scope</key>
+      <string>entity.name.type.model.prisma, entity.name.type.enum.prisma, entity.name.type.config.prisma, entity.name.function.graphql, support.constant.property-value.css, markup.bold, markup.italic, markup.quote, punctuation.definition.bold.markdown, punctuation.definition.italic.markdown, punctuation.definition.strikethrough.markdown, variable.other.assignment.prisma, punctuation.definition.markdown, source.graphql entity.name, punctuation.definition.bold, punctuation.definition.italic, punctuation.definition.strikethrough</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#c0b196</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Section titles</string>
+      <key>scope</key>
+      <string>entity.name.section.group-title.ini</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#d3869b</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Punctuation</string>
+      <key>scope</key>
+      <string>punctuation, meta.brace, keyword.operator.type, keyword.operator.type.annotation, keyword.operator.accessor.hcl, keyword.operator.list_type.prisma, source.prisma.array, source.lua, punctuation.definition.entity, punctuation.definition.entity.css, constant.character.entity, punctuation.definition.keyword.svelte, punctuation.separator, punctuation.terminator, punctuation.section, punctuation.accessor, punctuation.section.embedded, punctuation.definition.tag, punctuation.definition.tag.begin, punctuation.definition.tag.end, source.terraform keyword.operator.accessor</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#d65d0e</string>
+      </dict>
+    </dict>
+    <dict>
+      <key>name</key>
+      <string>Comments</string>
+      <key>scope</key>
+      <string>comment, punctuation.definition.comment, comment keyword, comment storage, comment storage.type, comment support, comment entity, comment variable, comment punctuation, comment constant, comment markup, comment keyword.operator.unit, comment keyword.other.unit, comment storage.type.class.jsdoc, comment storage.type.annotation.lua, comment support.class.lua, comment storage.type.class.ldoc, comment variable.other.jsdoc, comment entity.name.type.instance.jsdoc, comment punctuation.definition.block.tag</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#575a5b</string>
+      </dict>
+    </dict>
+  </array>
+  <key>uuid</key>
+  <string>6f0d3c0e-7a53-4d0e-9d0b-2f6f4d1b7c11</string>
+</dict>
+</plist>

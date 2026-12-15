@@ -1,5 +1,5 @@
 # Ghostty config - mirrors ~/.config/alacritty/alacritty.toml
-theme = gruvchad
+theme = light:gruvchad,dark:gruvchad-dark
 
 # Window
 window-decoration = false
