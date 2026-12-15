@@ -9,6 +9,7 @@ M.servers = {
 	"cssmodules_ls",
 	"lua_ls",
 	"graphql",
+	"prismals",
 	"basedpyright",
 	"eslint",
 	"gopls",
