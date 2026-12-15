@@ -9,6 +9,7 @@ os:
   edit: '[ -z "$NVIM" ] && (nvim -- {{filename}}) || (nvim --server "$NVIM" --remote-send "q" && nvim --server "$NVIM" --remote {{filename}})' # allows edit to open neovim without a tab in the existing session
   editAtLine: '[ -z "$NVIM" ] && (nvim +{{line}} -- {{filename}}) || (nvim --server "$NVIM" --remote-send "q" && nvim --server "$NVIM" --remote {{filename}} && nvim --server "$NVIM" --remote-send ":{{line}}<CR>")'
 gui:
+  scrollHeight: 40 # about half a page, to match ctrl+d/ctrl+u in nvim (also applies to the mouse wheel)
   showFileTree: false
   nerdFontsVersion: "3"
 keybinding:
