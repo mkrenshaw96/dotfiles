@@ -1,7 +1,8 @@
 git:
+  diffContextSize: 15
   diffRenderers:
     - colorArg: always
-      command: delta --paging=never
+      command: delta --paging=never --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
   skipHookPrefix: "-"
 os:
   editPreset: "nvim-remote"
