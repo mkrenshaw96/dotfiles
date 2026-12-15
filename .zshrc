@@ -32,6 +32,7 @@ export GOBIN="$HOME/.local/bin"
 export FZF_DEFAULT_OPTS='--height 40% --tmux bottom,40% --layout reverse --border top --style minimal'
 export BAT_THEME="Gruvchad"
 export DISABLE_AUTO_UPDATE="true" # to update run "omz update"
+export CLAUDE_CODE_FORCE_TERMINAL_IMAGES=1 # for mddog rendering inside of tmux
 
 
 # ~~~~~~~~~~~~~~~ Environment Variables ~~~~~~~~~~~~~~~~~~~~~~~~
