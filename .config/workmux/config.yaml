@@ -3,8 +3,8 @@ merge_strategy: rebase # Make workmux merge do rebase by default
 merge_keep: true # Keep worktree, window, and branch after merge by default
 confirm_unmerged_removal: false # Remove unmerged branches without confirmation
 agent: claude
-mode: window
-# mode: session
+# mode: window
+mode: session
 window_placement: rightmost # Create new windows in the last position
 
 # Copy local env files into each new worktree. Patterns with no match are skipped.
