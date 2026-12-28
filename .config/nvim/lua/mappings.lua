@@ -19,6 +19,11 @@ map("n", "<leader>Q", "<cmd> cclose<CR>", { desc = "Close quickfix list" })
 map({ "n", "v" }, "<tab>", "<cmd>bnext<CR>", { desc = "buffer goto next" })
 map({ "n", "v" }, "<S-tab>", "<cmd>bprev<CR>", { desc = "buffer goto prev" })
 map({ "n", "v" }, "<leader>x", "<cmd>bwipeout<CR>", { desc = "buffer close" })
+map("n", "<leader>cp", function()
+	local path = vim.fn.expand "%:p"
+	vim.fn.setreg("+", path)
+	vim.notify("Copied full path: " .. path)
+end, { desc = "Copy full file path" })
 
 -- LSP
 map({ "n", "v" }, "<leader>ca", vim.lsp.buf.code_action, { desc = "Code action" })
