@@ -70,27 +70,6 @@ prompt pure
 # ~~~~~~~~~~~~~~~ Prompt ~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-# ~~~~~~~~~~~~~~~ Aliases ~~~~~~~~~~~~~~~~~~~~~~~~
-
-alias update="source ~/.zshrc"
-alias v="nvim"
-alias cd="z"
-alias ls="eza --color=always --long --git --no-filesize --icons=always --no-time --no-user --no-permissions"
-alias cl="clear"
-alias claude-personal='CLAUDE_CONFIG_DIR=~/.claude-personal claude'
-alias wm="workmux"
-
-
-# --- Allera --- #
-alias sso="aws sts get-caller-identity --profile allera-dev >/dev/null 2>&1 || aws sso login --sso-session allera"
-
-# Default to allera-dev, but keep a profile that swp already set
-export AWS_PROFILE="${AWS_PROFILE:-allera-dev}"
-# --- Allera --- #
-
-# ~~~~~~~~~~~~~~~ Aliases ~~~~~~~~~~~~~~~~~~~~~~~~
-
-
 # ~~~~~~~~~~~~~~~ Completion ~~~~~~~~~~~~~~~~~~~~~~~~
 
 fpath=($fpath "/Users/michael/.zfunctions")
@@ -124,7 +103,6 @@ zstyle ':completion:*' menu select
 # ~~~~~~~~~~~~~~~ Completion ~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-
 # ~~~~~~~~~~~~~~~ Sourcing ~~~~~~~~~~~~~~~~~~~~~~~~
 
 source $ZSH/oh-my-zsh.sh
@@ -139,6 +117,26 @@ eval "$(mise activate zsh)"
 
 # ~~~~~~~~~~~~~~~ Sourcing ~~~~~~~~~~~~~~~~~~~~~~~~
 
+
+# ~~~~~~~~~~~~~~~ Aliases ~~~~~~~~~~~~~~~~~~~~~~~~
+
+alias update="source ~/.zshrc"
+alias v="nvim"
+alias cd="z"
+alias ls="eza --color=always --long --git --no-filesize --icons=always --no-time --no-user --no-permissions"
+alias cl="clear"
+alias claude-personal='CLAUDE_CONFIG_DIR=~/.claude-personal claude'
+alias wm="workmux"
+
+
+# --- Allera --- #
+alias sso="aws sts get-caller-identity --profile allera-dev >/dev/null 2>&1 || aws sso login --sso-session allera"
+
+# Default to allera-dev, but keep a profile that swp already set
+export AWS_PROFILE="${AWS_PROFILE:-allera-dev}"
+# --- Allera --- #
+
+# ~~~~~~~~~~~~~~~ Aliases ~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 # ~~~~~~~~~~~~~~~ Scripts ~~~~~~~~~~~~~~~~~~~~~~~~
